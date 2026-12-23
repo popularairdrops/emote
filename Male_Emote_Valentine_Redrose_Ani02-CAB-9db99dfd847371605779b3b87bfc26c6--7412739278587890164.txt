@@ -1,0 +1,2414 @@
+0 AnimationClip Base
+ 0 string m_Name = "Male_Emote_Valentine_Redrose_Ani02"
+ 0 bool m_Legacy = false
+ 0 bool m_Compressed = false
+ 1 bool m_UseHighQualityCurve = false
+ 0 vector m_RotationCurves
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 vector m_CompressedRotationCurves
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 vector m_EulerCurves
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 vector m_PositionCurves
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 vector m_ScaleCurves
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 vector m_FloatCurves
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 vector m_PPtrCurves
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 float m_SampleRate = 30
+ 0 int m_WrapMode = 0
+ 0 AABB m_Bounds
+  0 Vector3f m_Center
+   0 float x = 0
+   0 float y = 0
+   0 float z = 0
+  0 Vector3f m_Extent
+   0 float x = 0
+   0 float y = 0
+   0 float z = 0
+ 0 unsigned int m_MuscleClipSize = 5136
+ 0 ClipMuscleConstant m_MuscleClip
+  0 HumanPose m_DeltaPose
+   0 xform m_RootX
+    0 float3 t
+     0 float x = 0
+     0 float y = 0
+     0 float z = 0
+    0 float4 q
+     0 float x = 0
+     0 float y = 0
+     0 float z = 0
+     0 float w = 1
+    0 float3 s
+     0 float x = 1
+     0 float y = 1
+     0 float z = 1
+   0 float3 m_LookAtPosition
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+   0 float4 m_LookAtWeight
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+    0 float w = 0
+   0 staticvector m_GoalArray
+    0 Array Array (4 items)
+     0 int size = 4
+     [0]
+      0 HumanGoal data
+       0 xform m_X
+        0 float3 t
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+        0 float4 q
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+         0 float w = 1
+        0 float3 s
+         0 float x = 1
+         0 float y = 1
+         0 float z = 1
+       0 float m_WeightT = 0
+       0 float m_WeightR = 0
+       0 float3 m_HintT
+        0 float x = 0
+        0 float y = 0
+        0 float z = 0
+       0 float m_HintWeightT = 0
+     [1]
+      0 HumanGoal data
+       0 xform m_X
+        0 float3 t
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+        0 float4 q
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+         0 float w = 1
+        0 float3 s
+         0 float x = 1
+         0 float y = 1
+         0 float z = 1
+       0 float m_WeightT = 0
+       0 float m_WeightR = 0
+       0 float3 m_HintT
+        0 float x = 0
+        0 float y = 0
+        0 float z = 0
+       0 float m_HintWeightT = 0
+     [2]
+      0 HumanGoal data
+       0 xform m_X
+        0 float3 t
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+        0 float4 q
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+         0 float w = 1
+        0 float3 s
+         0 float x = 1
+         0 float y = 1
+         0 float z = 1
+       0 float m_WeightT = 0
+       0 float m_WeightR = 0
+       0 float3 m_HintT
+        0 float x = 0
+        0 float y = 0
+        0 float z = 0
+       0 float m_HintWeightT = 0
+     [3]
+      0 HumanGoal data
+       0 xform m_X
+        0 float3 t
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+        0 float4 q
+         0 float x = 0
+         0 float y = 0
+         0 float z = 0
+         0 float w = 1
+        0 float3 s
+         0 float x = 1
+         0 float y = 1
+         0 float z = 1
+       0 float m_WeightT = 0
+       0 float m_WeightR = 0
+       0 float3 m_HintT
+        0 float x = 0
+        0 float y = 0
+        0 float z = 0
+       0 float m_HintWeightT = 0
+   0 HandPose m_LeftHandPose
+    0 xform m_GrabX
+     0 float3 t
+      0 float x = 0
+      0 float y = 0
+      0 float z = 0
+     0 float4 q
+      0 float x = 0
+      0 float y = 0
+      0 float z = 0
+      0 float w = 1
+     0 float3 s
+      0 float x = 1
+      0 float y = 1
+      0 float z = 1
+    0 staticvector m_DoFArray
+     0 Array Array (20 items)
+      0 int size = 20
+      [0]
+       0 float data = 0
+      [1]
+       0 float data = 0
+      [2]
+       0 float data = 0
+      [3]
+       0 float data = 0
+      [4]
+       0 float data = 0
+      [5]
+       0 float data = 0
+      [6]
+       0 float data = 0
+      [7]
+       0 float data = 0
+      [8]
+       0 float data = 0
+      [9]
+       0 float data = 0
+      [10]
+       0 float data = 0
+      [11]
+       0 float data = 0
+      [12]
+       0 float data = 0
+      [13]
+       0 float data = 0
+      [14]
+       0 float data = 0
+      [15]
+       0 float data = 0
+      [16]
+       0 float data = 0
+      [17]
+       0 float data = 0
+      [18]
+       0 float data = 0
+      [19]
+       0 float data = 0
+    0 float m_Override = 0
+    0 float m_CloseOpen = 0
+    0 float m_InOut = 0
+    0 float m_Grab = 0
+   0 HandPose m_RightHandPose
+    0 xform m_GrabX
+     0 float3 t
+      0 float x = 0
+      0 float y = 0
+      0 float z = 0
+     0 float4 q
+      0 float x = 0
+      0 float y = 0
+      0 float z = 0
+      0 float w = 1
+     0 float3 s
+      0 float x = 1
+      0 float y = 1
+      0 float z = 1
+    0 staticvector m_DoFArray
+     0 Array Array (20 items)
+      0 int size = 20
+      [0]
+       0 float data = 0
+      [1]
+       0 float data = 0
+      [2]
+       0 float data = 0
+      [3]
+       0 float data = 0
+      [4]
+       0 float data = 0
+      [5]
+       0 float data = 0
+      [6]
+       0 float data = 0
+      [7]
+       0 float data = 0
+      [8]
+       0 float data = 0
+      [9]
+       0 float data = 0
+      [10]
+       0 float data = 0
+      [11]
+       0 float data = 0
+      [12]
+       0 float data = 0
+      [13]
+       0 float data = 0
+      [14]
+       0 float data = 0
+      [15]
+       0 float data = 0
+      [16]
+       0 float data = 0
+      [17]
+       0 float data = 0
+      [18]
+       0 float data = 0
+      [19]
+       0 float data = 0
+    0 float m_Override = 0
+    0 float m_CloseOpen = 0
+    0 float m_InOut = 0
+    0 float m_Grab = 0
+   0 staticvector m_DoFArray
+    0 Array Array (55 items)
+     0 int size = 55
+     [0]
+      0 float data = 0
+     [1]
+      0 float data = 0
+     [2]
+      0 float data = 0
+     [3]
+      0 float data = 0
+     [4]
+      0 float data = 0
+     [5]
+      0 float data = 0
+     [6]
+      0 float data = 0
+     [7]
+      0 float data = 0
+     [8]
+      0 float data = 0
+     [9]
+      0 float data = 0
+     [10]
+      0 float data = 0
+     [11]
+      0 float data = 0
+     [12]
+      0 float data = 0
+     [13]
+      0 float data = 0
+     [14]
+      0 float data = 0
+     [15]
+      0 float data = 0
+     [16]
+      0 float data = 0
+     [17]
+      0 float data = 0
+     [18]
+      0 float data = 0
+     [19]
+      0 float data = 0
+     [20]
+      0 float data = 0
+     [21]
+      0 float data = 0
+     [22]
+      0 float data = 0
+     [23]
+      0 float data = 0
+     [24]
+      0 float data = 0
+     [25]
+      0 float data = 0
+     [26]
+      0 float data = 0
+     [27]
+      0 float data = 0
+     [28]
+      0 float data = 0
+     [29]
+      0 float data = 0
+     [30]
+      0 float data = 0
+     [31]
+      0 float data = 0
+     [32]
+      0 float data = 0
+     [33]
+      0 float data = 0
+     [34]
+      0 float data = 0
+     [35]
+      0 float data = 0
+     [36]
+      0 float data = 0
+     [37]
+      0 float data = 0
+     [38]
+      0 float data = 0
+     [39]
+      0 float data = 0
+     [40]
+      0 float data = 0
+     [41]
+      0 float data = 0
+     [42]
+      0 float data = 0
+     [43]
+      0 float data = 0
+     [44]
+      0 float data = 0
+     [45]
+      0 float data = 0
+     [46]
+      0 float data = 0
+     [47]
+      0 float data = 0
+     [48]
+      0 float data = 0
+     [49]
+      0 float data = 0
+     [50]
+      0 float data = 0
+     [51]
+      0 float data = 0
+     [52]
+      0 float data = 0
+     [53]
+      0 float data = 0
+     [54]
+      0 float data = 0
+   0 staticvector m_TDoFArray
+    0 Array Array (21 items)
+     0 int size = 21
+     [0]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [1]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [2]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [3]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [4]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [5]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [6]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [7]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [8]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [9]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [10]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [11]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [12]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [13]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [14]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [15]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [16]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [17]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [18]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [19]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+     [20]
+      0 float3 data
+       0 float x = 0
+       0 float y = 0
+       0 float z = 0
+  0 xform m_StartX
+   0 float3 t
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+   0 float4 q
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+    0 float w = 1
+   0 float3 s
+    0 float x = 1
+    0 float y = 1
+    0 float z = 1
+  0 xform m_StopX
+   0 float3 t
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+   0 float4 q
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+    0 float w = 1
+   0 float3 s
+    0 float x = 1
+    0 float y = 1
+    0 float z = 1
+  0 xform m_LeftFootStartX
+   0 float3 t
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+   0 float4 q
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+    0 float w = 1
+   0 float3 s
+    0 float x = 1
+    0 float y = 1
+    0 float z = 1
+  0 xform m_RightFootStartX
+   0 float3 t
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+   0 float4 q
+    0 float x = 0
+    0 float y = 0
+    0 float z = 0
+    0 float w = 1
+   0 float3 s
+    0 float x = 1
+    0 float y = 1
+    0 float z = 1
+  0 float3 m_AverageSpeed
+   0 float x = 0
+   0 float y = 0
+   0 float z = 0
+  0 OffsetPtr m_Clip
+   0 Clip data
+    0 StreamedClip m_StreamedClip
+     0 vector data
+      0 Array Array (138 items)
+       0 int size = 138
+       [0]
+        0 unsigned int data = 4286578687
+       [1]
+        0 unsigned int data = 3
+       [2]
+        0 unsigned int data = 0
+       [3]
+        0 unsigned int data = 0
+       [4]
+        0 unsigned int data = 0
+       [5]
+        0 unsigned int data = 0
+       [6]
+        0 unsigned int data = 981668463
+       [7]
+        0 unsigned int data = 1
+       [8]
+        0 unsigned int data = 0
+       [9]
+        0 unsigned int data = 0
+       [10]
+        0 unsigned int data = 0
+       [11]
+        0 unsigned int data = 981668464
+       [12]
+        0 unsigned int data = 2
+       [13]
+        0 unsigned int data = 0
+       [14]
+        0 unsigned int data = 0
+       [15]
+        0 unsigned int data = 0
+       [16]
+        0 unsigned int data = 981668464
+       [17]
+        0 unsigned int data = 0
+       [18]
+        0 unsigned int data = 3
+       [19]
+        0 unsigned int data = 0
+       [20]
+        0 unsigned int data = 957857339
+       [21]
+        0 unsigned int data = 3083501562
+       [22]
+        0 unsigned int data = 829423615
+       [23]
+        0 unsigned int data = 981668463
+       [24]
+        0 unsigned int data = 1
+       [25]
+        0 unsigned int data = 957840059
+       [26]
+        0 unsigned int data = 3083467002
+       [27]
+        0 unsigned int data = 0
+       [28]
+        0 unsigned int data = 981668464
+       [29]
+        0 unsigned int data = 2
+       [30]
+        0 unsigned int data = 957850427
+       [31]
+        0 unsigned int data = 3083476218
+       [32]
+        0 unsigned int data = 2976907263
+       [33]
+        0 unsigned int data = 981668464
+       [34]
+        0 unsigned int data = 1042983595
+       [35]
+        0 unsigned int data = 3
+       [36]
+        0 unsigned int data = 0
+       [37]
+        0 unsigned int data = 1179826670
+       [38]
+        0 unsigned int data = 3286287957
+       [39]
+        0 unsigned int data = 914801661
+       [40]
+        0 unsigned int data = 981668463
+       [41]
+        0 unsigned int data = 1
+       [42]
+        0 unsigned int data = 1179826673
+       [43]
+        0 unsigned int data = 3286287960
+       [44]
+        0 unsigned int data = 914793981
+       [45]
+        0 unsigned int data = 981668464
+       [46]
+        0 unsigned int data = 2
+       [47]
+        0 unsigned int data = 1179826664
+       [48]
+        0 unsigned int data = 3286287951
+       [49]
+        0 unsigned int data = 914801661
+       [50]
+        0 unsigned int data = 981668461
+       [51]
+        0 unsigned int data = 1045220558
+       [52]
+        0 unsigned int data = 3
+       [53]
+        0 unsigned int data = 0
+       [54]
+        0 unsigned int data = 3335698945
+       [55]
+        0 unsigned int data = 1151898828
+       [56]
+        0 unsigned int data = 1097843348
+       [57]
+        0 unsigned int data = 981670762
+       [58]
+        0 unsigned int data = 1
+       [59]
+        0 unsigned int data = 3335698947
+       [60]
+        0 unsigned int data = 1151898830
+       [61]
+        0 unsigned int data = 1097843351
+       [62]
+        0 unsigned int data = 981670762
+       [63]
+        0 unsigned int data = 2
+       [64]
+        0 unsigned int data = 3335698939
+       [65]
+        0 unsigned int data = 1151898823
+       [66]
+        0 unsigned int data = 1097843341
+       [67]
+        0 unsigned int data = 981670762
+       [68]
+        0 unsigned int data = 1047457520
+       [69]
+        0 unsigned int data = 3
+       [70]
+        0 unsigned int data = 0
+       [71]
+        0 unsigned int data = 1179826699
+       [72]
+        0 unsigned int data = 3294676591
+       [73]
+        0 unsigned int data = 1097843338
+       [74]
+        0 unsigned int data = 1065353218
+       [75]
+        0 unsigned int data = 1
+       [76]
+        0 unsigned int data = 1179826694
+       [77]
+        0 unsigned int data = 3294676588
+       [78]
+        0 unsigned int data = 1097843345
+       [79]
+        0 unsigned int data = 1065353220
+       [80]
+        0 unsigned int data = 2
+       [81]
+        0 unsigned int data = 1179826688
+       [82]
+        0 unsigned int data = 3294676579
+       [83]
+        0 unsigned int data = 1097843336
+       [84]
+        0 unsigned int data = 1065353213
+       [85]
+        0 unsigned int data = 1049135241
+       [86]
+        0 unsigned int data = 3
+       [87]
+        0 unsigned int data = 0
+       [88]
+        0 unsigned int data = 3058450541
+       [89]
+        0 unsigned int data = 923459889
+       [90]
+        0 unsigned int data = 3065249793
+       [91]
+        0 unsigned int data = 1065353214
+       [92]
+        0 unsigned int data = 1
+       [93]
+        0 unsigned int data = 3047986373
+       [94]
+        0 unsigned int data = 915304654
+       [95]
+        0 unsigned int data = 3060793345
+       [96]
+        0 unsigned int data = 1065353219
+       [97]
+        0 unsigned int data = 2
+       [98]
+        0 unsigned int data = 3045519782
+       [99]
+        0 unsigned int data = 890433657
+       [100]
+        0 unsigned int data = 904921090
+       [101]
+        0 unsigned int data = 1065353212
+       [102]
+        0 unsigned int data = 1072902964
+       [103]
+        0 unsigned int data = 3
+       [104]
+        0 unsigned int data = 0
+       [105]
+        0 unsigned int data = 3127021653
+       [106]
+        0 unsigned int data = 954269759
+       [107]
+        0 unsigned int data = 3056861195
+       [108]
+        0 unsigned int data = 1065353215
+       [109]
+        0 unsigned int data = 1
+       [110]
+        0 unsigned int data = 0
+       [111]
+        0 unsigned int data = 0
+       [112]
+        0 unsigned int data = 0
+       [113]
+        0 unsigned int data = 1065353218
+       [114]
+        0 unsigned int data = 2
+       [115]
+        0 unsigned int data = 3124973615
+       [116]
+        0 unsigned int data = 956514325
+       [117]
+        0 unsigned int data = 3063283721
+       [118]
+        0 unsigned int data = 1065353212
+       [119]
+        0 unsigned int data = 1073741824
+       [120]
+        0 unsigned int data = 3
+       [121]
+        0 unsigned int data = 0
+       [122]
+        0 unsigned int data = 0
+       [123]
+        0 unsigned int data = 0
+       [124]
+        0 unsigned int data = 0
+       [125]
+        0 unsigned int data = 1065353214
+       [126]
+        0 unsigned int data = 1
+       [127]
+        0 unsigned int data = 0
+       [128]
+        0 unsigned int data = 0
+       [129]
+        0 unsigned int data = 0
+       [130]
+        0 unsigned int data = 1065353218
+       [131]
+        0 unsigned int data = 2
+       [132]
+        0 unsigned int data = 0
+       [133]
+        0 unsigned int data = 0
+       [134]
+        0 unsigned int data = 0
+       [135]
+        0 unsigned int data = 1065353213
+       [136]
+        0 unsigned int data = 2139095040
+       [137]
+        0 unsigned int data = 0
+     0 unsigned int curveCount = 3
+    0 DenseClip m_DenseClip
+     0 int m_FrameCount = 62
+     0 unsigned int m_CurveCount = 7
+     0 float m_SampleRate = 30
+     0 float m_BeginTime = 0
+     0 vector m_SampleArray
+      0 Array Array (434 items)
+       0 int size = 434
+       [0]
+        0 float data = -0.14359055
+       [1]
+        0 float data = -0.026722861
+       [2]
+        0 float data = 0.44260317
+       [3]
+        0 float data = 0.5069507
+       [4]
+        0 float data = 0.82011056
+       [5]
+        0 float data = 0.042863954
+       [6]
+        0 float data = -0.26188236
+       [7]
+        0 float data = -0.12589705
+       [8]
+        0 float data = 0.017613813
+       [9]
+        0 float data = 0.44856238
+       [10]
+        0 float data = 0.47722787
+       [11]
+        0 float data = 0.83628315
+       [12]
+        0 float data = 0.10773111
+       [13]
+        0 float data = -0.24754415
+       [14]
+        0 float data = -0.10977616
+       [15]
+        0 float data = 0.06602517
+       [16]
+        0 float data = 0.46428993
+       [17]
+        0 float data = 0.4527343
+       [18]
+        0 float data = 0.8391582
+       [19]
+        0 float data = 0.18257943
+       [20]
+        0 float data = -0.23904146
+       [21]
+        0 float data = -0.09557128
+       [22]
+        0 float data = 0.10409091
+       [23]
+        0 float data = 0.48709774
+       [24]
+        0 float data = 0.4251896
+       [25]
+        0 float data = 0.8437419
+       [26]
+        0 float data = 0.24538109
+       [27]
+        0 float data = -0.21702886
+       [28]
+        0 float data = -0.08142509
+       [29]
+        0 float data = 0.120215245
+       [30]
+        0 float data = 0.51083344
+       [31]
+        0 float data = 0.387069
+       [32]
+        0 float data = 0.8653144
+       [33]
+        0 float data = 0.2749416
+       [34]
+        0 float data = -0.1606726
+       [35]
+        0 float data = -0.057479743
+       [36]
+        0 float data = 0.10202171
+       [37]
+        0 float data = 0.53389394
+       [38]
+        0 float data = 0.3044379
+       [39]
+        0 float data = 0.9254516
+       [40]
+        0 float data = 0.22544172
+       [41]
+        0 float data = 0.005743615
+       [42]
+        0 float data = -0.028771685
+       [43]
+        0 float data = 0.06599811
+       [44]
+        0 float data = 0.5644279
+       [45]
+        0 float data = 0.19525242
+       [46]
+        0 float data = 0.94445264
+       [47]
+        0 float data = 0.12061623
+       [48]
+        0 float data = 0.23523915
+       [49]
+        0 float data = -0.022880783
+       [50]
+        0 float data = 0.034144677
+       [51]
+        0 float data = 0.5852346
+       [52]
+        0 float data = 0.13675295
+       [53]
+        0 float data = 0.92391497
+       [54]
+        0 float data = 0.06218553
+       [55]
+        0 float data = 0.35187048
+       [56]
+        0 float data = -0.03953857
+       [57]
+        0 float data = 0.013243056
+       [58]
+        0 float data = 0.5700317
+       [59]
+        0 float data = 0.13919418
+       [60]
+        0 float data = 0.9391019
+       [61]
+        0 float data = 0.093294084
+       [62]
+        0 float data = 0.3000147
+       [63]
+        0 float data = -0.07170268
+       [64]
+        0 float data = -0.0065475274
+       [65]
+        0 float data = 0.54172415
+       [66]
+        0 float data = 0.17245534
+       [67]
+        0 float data = 0.9589629
+       [68]
+        0 float data = 0.15819669
+       [69]
+        0 float data = 0.16007221
+       [70]
+        0 float data = -0.110247985
+       [71]
+        0 float data = -0.029358532
+       [72]
+        0 float data = 0.5155579
+       [73]
+        0 float data = 0.23487757
+       [74]
+        0 float data = 0.94697404
+       [75]
+        0 float data = 0.21886002
+       [76]
+        0 float data = -0.013153354
+       [77]
+        0 float data = -0.14395341
+       [78]
+        0 float data = -0.053291626
+       [79]
+        0 float data = 0.49548018
+       [80]
+        0 float data = 0.30732787
+       [81]
+        0 float data = 0.90662843
+       [82]
+        0 float data = 0.24493976
+       [83]
+        0 float data = -0.15355456
+       [84]
+        0 float data = -0.17152208
+       [85]
+        0 float data = -0.08806719
+       [86]
+        0 float data = 0.47368705
+       [87]
+        0 float data = 0.41439918
+       [88]
+        0 float data = 0.8459467
+       [89]
+        0 float data = 0.22224914
+       [90]
+        0 float data = -0.2515012
+       [91]
+        0 float data = -0.19419977
+       [92]
+        0 float data = -0.13505681
+       [93]
+        0 float data = 0.4522524
+       [94]
+        0 float data = 0.5466496
+       [95]
+        0 float data = 0.7606336
+       [96]
+        0 float data = 0.17115039
+       [97]
+        0 float data = -0.30548054
+       [98]
+        0 float data = -0.20332551
+       [99]
+        0 float data = -0.18561713
+       [100]
+        0 float data = 0.43424812
+       [101]
+        0 float data = 0.63501513
+       [102]
+        0 float data = 0.7055595
+       [103]
+        0 float data = 0.1241291
+       [104]
+        0 float data = -0.28902167
+       [105]
+        0 float data = -0.19617239
+       [106]
+        0 float data = -0.24028815
+       [107]
+        0 float data = 0.41958266
+       [108]
+        0 float data = 0.65961915
+       [109]
+        0 float data = 0.71744347
+       [110]
+        0 float data = 0.07947741
+       [111]
+        0 float data = -0.2106105
+       [112]
+        0 float data = -0.18281789
+       [113]
+        0 float data = -0.2991615
+       [114]
+        0 float data = 0.41241023
+       [115]
+        0 float data = 0.6424105
+       [116]
+        0 float data = 0.7593641
+       [117]
+        0 float data = 0.021000793
+       [118]
+        0 float data = -0.101162545
+       [119]
+        0 float data = -0.16781066
+       [120]
+        0 float data = -0.35225493
+       [121]
+        0 float data = 0.41137016
+       [122]
+        0 float data = 0.6029343
+       [123]
+        0 float data = 0.79539263
+       [124]
+        0 float data = -0.06114491
+       [125]
+        0 float data = 0.009065405
+       [126]
+        0 float data = -0.1543962
+       [127]
+        0 float data = -0.38941848
+       [128]
+        0 float data = 0.4126773
+       [129]
+        0 float data = 0.5674639
+       [130]
+        0 float data = 0.8052648
+       [131]
+        0 float data = -0.13642095
+       [132]
+        0 float data = 0.10451194
+       [133]
+        0 float data = -0.13908
+       [134]
+        0 float data = -0.41375262
+       [135]
+        0 float data = 0.41403997
+       [136]
+        0 float data = 0.5463232
+       [137]
+        0 float data = 0.7916434
+       [138]
+        0 float data = -0.18403974
+       [139]
+        0 float data = 0.20377168
+       [140]
+        0 float data = -0.119554326
+       [141]
+        0 float data = -0.42898872
+       [142]
+        0 float data = 0.4157092
+       [143]
+        0 float data = 0.5291114
+       [144]
+        0 float data = 0.7627527
+       [145]
+        0 float data = -0.20915172
+       [146]
+        0 float data = 0.30741668
+       [147]
+        0 float data = -0.09894839
+       [148]
+        0 float data = -0.4375041
+       [149]
+        0 float data = 0.41841766
+       [150]
+        0 float data = 0.5077384
+       [151]
+        0 float data = 0.72614527
+       [152]
+        0 float data = -0.2164845
+       [153]
+        0 float data = 0.40814948
+       [154]
+        0 float data = -0.08132975
+       [155]
+        0 float data = -0.44234565
+       [156]
+        0 float data = 0.42192692
+       [157]
+        0 float data = 0.4843036
+       [158]
+        0 float data = 0.6885307
+       [159]
+        0 float data = -0.21608892
+       [160]
+        0 float data = 0.4929728
+       [161]
+        0 float data = -0.0696996
+       [162]
+        0 float data = -0.4456775
+       [163]
+        0 float data = 0.42625204
+       [164]
+        0 float data = 0.46071744
+       [165]
+        0 float data = 0.6601599
+       [166]
+        0 float data = -0.22336818
+       [167]
+        0 float data = 0.5495771
+       [168]
+        0 float data = -0.063321695
+       [169]
+        0 float data = -0.44764423
+       [170]
+        0 float data = 0.4315212
+       [171]
+        0 float data = 0.4396986
+       [172]
+        0 float data = 0.6478501
+       [173]
+        0 float data = -0.24944226
+       [174]
+        0 float data = 0.5703667
+       [175]
+        0 float data = -0.060657084
+       [176]
+        0 float data = -0.44826397
+       [177]
+        0 float data = 0.43766627
+       [178]
+        0 float data = 0.42516166
+       [179]
+        0 float data = 0.6454953
+       [180]
+        0 float data = -0.28692934
+       [181]
+        0 float data = 0.5658762
+       [182]
+        0 float data = -0.060166806
+       [183]
+        0 float data = -0.44755483
+       [184]
+        0 float data = 0.44461903
+       [185]
+        0 float data = 0.42081085
+       [186]
+        0 float data = 0.6439611
+       [187]
+        0 float data = -0.32348022
+       [188]
+        0 float data = 0.5509927
+       [189]
+        0 float data = -0.060311917
+       [190]
+        0 float data = -0.44553488
+       [191]
+        0 float data = 0.4523113
+       [192]
+        0 float data = 0.42791098
+       [193]
+        0 float data = 0.63639855
+       [194]
+        0 float data = -0.34927896
+       [195]
+        0 float data = 0.53847903
+       [196]
+        0 float data = -0.059944782
+       [197]
+        0 float data = -0.4422844
+       [198]
+        0 float data = 0.4594236
+       [199]
+        0 float data = 0.43826795
+       [200]
+        0 float data = 0.62490517
+       [201]
+        0 float data = -0.36186644
+       [202]
+        0 float data = 0.5352265
+       [203]
+        0 float data = -0.05927272
+       [204]
+        0 float data = -0.4381388
+       [205]
+        0 float data = 0.46447137
+       [206]
+        0 float data = 0.4447298
+       [207]
+        0 float data = 0.6140498
+       [208]
+        0 float data = -0.3624927
+       [209]
+        0 float data = 0.5419842
+       [210]
+        0 float data = -0.05878909
+       [211]
+        0 float data = -0.4335003
+       [212]
+        0 float data = 0.46713898
+       [213]
+        0 float data = 0.44671786
+       [214]
+        0 float data = 0.60804963
+       [215]
+        0 float data = -0.35895684
+       [216]
+        0 float data = 0.54942584
+       [217]
+        0 float data = -0.058603335
+       [218]
+        0 float data = -0.42880976
+       [219]
+        0 float data = 0.46781293
+       [220]
+        0 float data = 0.4457461
+       [221]
+        0 float data = 0.60697794
+       [222]
+        0 float data = -0.3551218
+       [223]
+        0 float data = 0.55391705
+       [224]
+        0 float data = -0.05845111
+       [225]
+        0 float data = -0.42453295
+       [226]
+        0 float data = 0.4677872
+       [227]
+        0 float data = 0.44374028
+       [228]
+        0 float data = 0.60767275
+       [229]
+        0 float data = -0.35036182
+       [230]
+        0 float data = 0.55786973
+       [231]
+        0 float data = -0.058264997
+       [232]
+        0 float data = -0.4211082
+       [233]
+        0 float data = 0.46810707
+       [234]
+        0 float data = 0.44069374
+       [235]
+        0 float data = 0.60903984
+       [236]
+        0 float data = -0.34645262
+       [237]
+        0 float data = 0.56132007
+       [238]
+        0 float data = -0.057977572
+       [239]
+        0 float data = -0.4189739
+       [240]
+        0 float data = 0.4698177
+       [241]
+        0 float data = 0.4365998
+       [242]
+        0 float data = 0.6099848
+       [243]
+        0 float data = -0.34516993
+       [244]
+        0 float data = 0.56430435
+       [245]
+        0 float data = -0.05752142
+       [246]
+        0 float data = -0.41856837
+       [247]
+        0 float data = 0.47396427
+       [248]
+        0 float data = 0.4314517
+       [249]
+        0 float data = 0.6094134
+       [250]
+        0 float data = -0.3482894
+       [251]
+        0 float data = 0.566859
+       [252]
+        0 float data = -0.05703085
+       [253]
+        0 float data = -0.41961235
+       [254]
+        0 float data = 0.4813203
+       [255]
+        0 float data = 0.4252428
+       [256]
+        0 float data = 0.6062312
+       [257]
+        0 float data = -0.35758677
+       [258]
+        0 float data = 0.5690202
+       [259]
+        0 float data = -0.056649912
+       [260]
+        0 float data = -0.42148295
+       [261]
+        0 float data = 0.4913955
+       [262]
+        0 float data = 0.41816875
+       [263]
+        0 float data = 0.60021585
+       [264]
+        0 float data = -0.37225395
+       [265]
+        0 float data = 0.5708698
+       [266]
+        0 float data = -0.05632574
+       [267]
+        0 float data = -0.42410198
+       [268]
+        0 float data = 0.5033386
+       [269]
+        0 float data = 0.41089973
+       [270]
+        0 float data = 0.5925815
+       [271]
+        0 float data = -0.3891603
+       [272]
+        0 float data = 0.57232744
+       [273]
+        0 float data = -0.056005463
+       [274]
+        0 float data = -0.42739132
+       [275]
+        0 float data = 0.5162981
+       [276]
+        0 float data = 0.40414095
+       [277]
+        0 float data = 0.5843888
+       [278]
+        0 float data = -0.4065976
+       [279]
+        0 float data = 0.5731862
+       [280]
+        0 float data = -0.05563621
+       [281]
+        0 float data = -0.4312728
+       [282]
+        0 float data = 0.5294229
+       [283]
+        0 float data = 0.39859754
+       [284]
+        0 float data = 0.57669836
+       [285]
+        0 float data = -0.4228577
+       [286]
+        0 float data = 0.5732394
+       [287]
+        0 float data = -0.05516511
+       [288]
+        0 float data = -0.4356683
+       [289]
+        0 float data = 0.5418615
+       [290]
+        0 float data = 0.39497483
+       [291]
+        0 float data = 0.57057095
+       [292]
+        0 float data = -0.4362322
+       [293]
+        0 float data = 0.57227993
+       [294]
+        0 float data = -0.054539293
+       [295]
+        0 float data = -0.44049963
+       [296]
+        0 float data = 0.55276257
+       [297]
+        0 float data = 0.3939779
+       [298]
+        0 float data = 0.5670672
+       [299]
+        0 float data = -0.445013
+       [300]
+        0 float data = 0.57010114
+       [301]
+        0 float data = -0.05377754
+       [302]
+        0 float data = -0.44635183
+       [303]
+        0 float data = 0.5624329
+       [304]
+        0 float data = 0.39631203
+       [305]
+        0 float data = 0.5672478
+       [306]
+        0 float data = -0.44749185
+       [307]
+        0 float data = 0.566496
+       [308]
+        0 float data = -0.053036757
+       [309]
+        0 float data = -0.45340186
+       [310]
+        0 float data = 0.5717735
+       [311]
+        0 float data = 0.40225628
+       [312]
+        0 float data = 0.57014686
+       [313]
+        0 float data = -0.44394335
+       [314]
+        0 float data = 0.56194097
+       [315]
+        0 float data = -0.052471414
+       [316]
+        0 float data = -0.46095932
+       [317]
+        0 float data = 0.58082575
+       [318]
+        0 float data = 0.4109273
+       [319]
+        0 float data = 0.57380754
+       [320]
+        0 float data = -0.4366254
+       [321]
+        0 float data = 0.55723155
+       [322]
+        0 float data = -0.05223596
+       [323]
+        0 float data = -0.46833393
+       [324]
+        0 float data = 0.58963084
+       [325]
+        0 float data = 0.42128643
+       [326]
+        0 float data = 0.5778043
+       [327]
+        0 float data = -0.4268046
+       [328]
+        0 float data = 0.5526399
+       [329]
+        0 float data = -0.05248486
+       [330]
+        0 float data = -0.4748354
+       [331]
+        0 float data = 0.5982302
+       [332]
+        0 float data = 0.43229517
+       [333]
+        0 float data = 0.5817116
+       [334]
+        0 float data = -0.41574764
+       [335]
+        0 float data = 0.5484382
+       [336]
+        0 float data = -0.05313614
+       [337]
+        0 float data = -0.47979566
+       [338]
+        0 float data = 0.6062165
+       [339]
+        0 float data = 0.44291487
+       [340]
+        0 float data = 0.5851037
+       [341]
+        0 float data = -0.40472126
+       [342]
+        0 float data = 0.54489845
+       [343]
+        0 float data = -0.053940814
+       [344]
+        0 float data = -0.4831988
+       [345]
+        0 float data = 0.61313117
+       [346]
+        0 float data = 0.45210692
+       [347]
+        0 float data = 0.5875551
+       [348]
+        0 float data = -0.39499202
+       [349]
+        0 float data = 0.5422929
+       [350]
+        0 float data = -0.054802824
+       [351]
+        0 float data = -0.48533276
+       [352]
+        0 float data = 0.6189407
+       [353]
+        0 float data = 0.45883277
+       [354]
+        0 float data = 0.58864015
+       [355]
+        0 float data = -0.38782662
+       [356]
+        0 float data = 0.5408935
+       [357]
+        0 float data = -0.055626117
+       [358]
+        0 float data = -0.4864856
+       [359]
+        0 float data = 0.62361145
+       [360]
+        0 float data = 0.46309724
+       [361]
+        0 float data = 0.5889319
+       [362]
+        0 float data = -0.38324636
+       [363]
+        0 float data = 0.5402636
+       [364]
+        0 float data = -0.056314625
+       [365]
+        0 float data = -0.4869453
+       [366]
+        0 float data = 0.6271098
+       [367]
+        0 float data = 0.46578416
+       [368]
+        0 float data = 0.58927447
+       [369]
+        0 float data = -0.38024175
+       [370]
+        0 float data = 0.53977513
+       [371]
+        0 float data = -0.0567723
+       [372]
+        0 float data = -0.48699993
+       [373]
+        0 float data = 0.6294023
+       [374]
+        0 float data = 0.46717355
+       [375]
+        0 float data = 0.58964884
+       [376]
+        0 float data = -0.3785332
+       [377]
+        0 float data = 0.5394135
+       [378]
+        0 float data = -0.057016477
+       [379]
+        0 float data = -0.4868566
+       [380]
+        0 float data = 0.6307107
+       [381]
+        0 float data = 0.46754536
+       [382]
+        0 float data = 0.5900361
+       [383]
+        0 float data = -0.37784123
+       [384]
+        0 float data = 0.539164
+       [385]
+        0 float data = -0.05715294
+       [386]
+        0 float data = -0.48655695
+       [387]
+        0 float data = 0.6314085
+       [388]
+        0 float data = 0.4671796
+       [389]
+        0 float data = 0.59041727
+       [390]
+        0 float data = -0.37788624
+       [391]
+        0 float data = 0.5390121
+       [392]
+        0 float data = -0.057218093
+       [393]
+        0 float data = -0.4861409
+       [394]
+        0 float data = 0.6316884
+       [395]
+        0 float data = 0.46635628
+       [396]
+        0 float data = 0.59077346
+       [397]
+        0 float data = -0.37838864
+       [398]
+        0 float data = 0.53894305
+       [399]
+        0 float data = -0.057248335
+       [400]
+        0 float data = -0.48564854
+       [401]
+        0 float data = 0.6317432
+       [402]
+        0 float data = 0.46535534
+       [403]
+        0 float data = 0.5910856
+       [404]
+        0 float data = -0.37906894
+       [405]
+        0 float data = 0.5389423
+       [406]
+        0 float data = -0.057280075
+       [407]
+        0 float data = -0.48511982
+       [408]
+        0 float data = 0.6317656
+       [409]
+        0 float data = 0.4644568
+       [410]
+        0 float data = 0.5913349
+       [411]
+        0 float data = -0.37964755
+       [412]
+        0 float data = 0.5389951
+       [413]
+        0 float data = -0.05734972
+       [414]
+        0 float data = -0.48459482
+       [415]
+        0 float data = 0.6319484
+       [416]
+        0 float data = 0.46394062
+       [417]
+        0 float data = 0.5915022
+       [418]
+        0 float data = -0.37984493
+       [419]
+        0 float data = 0.5390868
+       [420]
+        0 float data = -0.05749367
+       [421]
+        0 float data = -0.48411348
+       [422]
+        0 float data = 0.6324843
+       [423]
+        0 float data = 0.46408683
+       [424]
+        0 float data = 0.59156865
+       [425]
+        0 float data = -0.37938154
+       [426]
+        0 float data = 0.53920287
+       [427]
+        0 float data = -0.05749367
+       [428]
+        0 float data = -0.48411348
+       [429]
+        0 float data = 0.6324843
+       [430]
+        0 float data = 0.46408683
+       [431]
+        0 float data = 0.59156865
+       [432]
+        0 float data = -0.37938154
+       [433]
+        0 float data = 0.53920287
+    0 ConstantClip m_ConstantClip
+     0 vector data
+      0 Array Array (20 items)
+       0 int size = 20
+       [0]
+        0 float data = -0
+       [1]
+        0 float data = 0
+       [2]
+        0 float data = 0
+       [3]
+        0 float data = -0
+       [4]
+        0 float data = 0
+       [5]
+        0 float data = 0
+       [6]
+        0 float data = -0.7071068
+       [7]
+        0 float data = 0
+       [8]
+        0 float data = -0
+       [9]
+        0 float data = 0.7071068
+       [10]
+        0 float data = -0.7071068
+       [11]
+        0 float data = 0
+       [12]
+        0 float data = -0
+       [13]
+        0 float data = 0.7071068
+       [14]
+        0 float data = 1
+       [15]
+        0 float data = 1
+       [16]
+        0 float data = 1
+       [17]
+        0 float data = 1
+       [18]
+        0 float data = 1
+       [19]
+        0 float data = 1
+  0 float m_StartTime = 0
+  0 float m_StopTime = 2
+  0 float m_OrientationOffsetY = 0
+  0 float m_Level = 0
+  0 float m_CycleOffset = 0
+  0 float m_AverageAngularSpeed = 0
+  0 staticvector m_IndexArray
+   0 Array Array (200 items)
+    0 int size = 200
+    [0]
+     0 int data = -1
+    [1]
+     0 int data = -1
+    [2]
+     0 int data = -1
+    [3]
+     0 int data = -1
+    [4]
+     0 int data = -1
+    [5]
+     0 int data = -1
+    [6]
+     0 int data = -1
+    [7]
+     0 int data = -1
+    [8]
+     0 int data = -1
+    [9]
+     0 int data = -1
+    [10]
+     0 int data = -1
+    [11]
+     0 int data = -1
+    [12]
+     0 int data = -1
+    [13]
+     0 int data = -1
+    [14]
+     0 int data = -1
+    [15]
+     0 int data = -1
+    [16]
+     0 int data = -1
+    [17]
+     0 int data = -1
+    [18]
+     0 int data = -1
+    [19]
+     0 int data = -1
+    [20]
+     0 int data = -1
+    [21]
+     0 int data = -1
+    [22]
+     0 int data = -1
+    [23]
+     0 int data = -1
+    [24]
+     0 int data = -1
+    [25]
+     0 int data = -1
+    [26]
+     0 int data = -1
+    [27]
+     0 int data = -1
+    [28]
+     0 int data = -1
+    [29]
+     0 int data = -1
+    [30]
+     0 int data = -1
+    [31]
+     0 int data = -1
+    [32]
+     0 int data = -1
+    [33]
+     0 int data = -1
+    [34]
+     0 int data = -1
+    [35]
+     0 int data = -1
+    [36]
+     0 int data = -1
+    [37]
+     0 int data = -1
+    [38]
+     0 int data = -1
+    [39]
+     0 int data = -1
+    [40]
+     0 int data = -1
+    [41]
+     0 int data = -1
+    [42]
+     0 int data = -1
+    [43]
+     0 int data = -1
+    [44]
+     0 int data = -1
+    [45]
+     0 int data = -1
+    [46]
+     0 int data = -1
+    [47]
+     0 int data = -1
+    [48]
+     0 int data = -1
+    [49]
+     0 int data = -1
+    [50]
+     0 int data = -1
+    [51]
+     0 int data = -1
+    [52]
+     0 int data = -1
+    [53]
+     0 int data = -1
+    [54]
+     0 int data = -1
+    [55]
+     0 int data = -1
+    [56]
+     0 int data = -1
+    [57]
+     0 int data = -1
+    [58]
+     0 int data = -1
+    [59]
+     0 int data = -1
+    [60]
+     0 int data = -1
+    [61]
+     0 int data = -1
+    [62]
+     0 int data = -1
+    [63]
+     0 int data = -1
+    [64]
+     0 int data = -1
+    [65]
+     0 int data = -1
+    [66]
+     0 int data = -1
+    [67]
+     0 int data = -1
+    [68]
+     0 int data = -1
+    [69]
+     0 int data = -1
+    [70]
+     0 int data = -1
+    [71]
+     0 int data = -1
+    [72]
+     0 int data = -1
+    [73]
+     0 int data = -1
+    [74]
+     0 int data = -1
+    [75]
+     0 int data = -1
+    [76]
+     0 int data = -1
+    [77]
+     0 int data = -1
+    [78]
+     0 int data = -1
+    [79]
+     0 int data = -1
+    [80]
+     0 int data = -1
+    [81]
+     0 int data = -1
+    [82]
+     0 int data = -1
+    [83]
+     0 int data = -1
+    [84]
+     0 int data = -1
+    [85]
+     0 int data = -1
+    [86]
+     0 int data = -1
+    [87]
+     0 int data = -1
+    [88]
+     0 int data = -1
+    [89]
+     0 int data = -1
+    [90]
+     0 int data = -1
+    [91]
+     0 int data = -1
+    [92]
+     0 int data = -1
+    [93]
+     0 int data = -1
+    [94]
+     0 int data = -1
+    [95]
+     0 int data = -1
+    [96]
+     0 int data = -1
+    [97]
+     0 int data = -1
+    [98]
+     0 int data = -1
+    [99]
+     0 int data = -1
+    [100]
+     0 int data = -1
+    [101]
+     0 int data = -1
+    [102]
+     0 int data = -1
+    [103]
+     0 int data = -1
+    [104]
+     0 int data = -1
+    [105]
+     0 int data = -1
+    [106]
+     0 int data = -1
+    [107]
+     0 int data = -1
+    [108]
+     0 int data = -1
+    [109]
+     0 int data = -1
+    [110]
+     0 int data = -1
+    [111]
+     0 int data = -1
+    [112]
+     0 int data = -1
+    [113]
+     0 int data = -1
+    [114]
+     0 int data = -1
+    [115]
+     0 int data = -1
+    [116]
+     0 int data = -1
+    [117]
+     0 int data = -1
+    [118]
+     0 int data = -1
+    [119]
+     0 int data = -1
+    [120]
+     0 int data = -1
+    [121]
+     0 int data = -1
+    [122]
+     0 int data = -1
+    [123]
+     0 int data = -1
+    [124]
+     0 int data = -1
+    [125]
+     0 int data = -1
+    [126]
+     0 int data = -1
+    [127]
+     0 int data = -1
+    [128]
+     0 int data = -1
+    [129]
+     0 int data = -1
+    [130]
+     0 int data = -1
+    [131]
+     0 int data = -1
+    [132]
+     0 int data = -1
+    [133]
+     0 int data = -1
+    [134]
+     0 int data = -1
+    [135]
+     0 int data = -1
+    [136]
+     0 int data = -1
+    [137]
+     0 int data = -1
+    [138]
+     0 int data = -1
+    [139]
+     0 int data = -1
+    [140]
+     0 int data = -1
+    [141]
+     0 int data = -1
+    [142]
+     0 int data = -1
+    [143]
+     0 int data = -1
+    [144]
+     0 int data = -1
+    [145]
+     0 int data = -1
+    [146]
+     0 int data = -1
+    [147]
+     0 int data = -1
+    [148]
+     0 int data = -1
+    [149]
+     0 int data = -1
+    [150]
+     0 int data = -1
+    [151]
+     0 int data = -1
+    [152]
+     0 int data = -1
+    [153]
+     0 int data = -1
+    [154]
+     0 int data = -1
+    [155]
+     0 int data = -1
+    [156]
+     0 int data = -1
+    [157]
+     0 int data = -1
+    [158]
+     0 int data = -1
+    [159]
+     0 int data = -1
+    [160]
+     0 int data = -1
+    [161]
+     0 int data = -1
+    [162]
+     0 int data = -1
+    [163]
+     0 int data = -1
+    [164]
+     0 int data = -1
+    [165]
+     0 int data = -1
+    [166]
+     0 int data = -1
+    [167]
+     0 int data = -1
+    [168]
+     0 int data = -1
+    [169]
+     0 int data = -1
+    [170]
+     0 int data = -1
+    [171]
+     0 int data = -1
+    [172]
+     0 int data = -1
+    [173]
+     0 int data = -1
+    [174]
+     0 int data = -1
+    [175]
+     0 int data = -1
+    [176]
+     0 int data = -1
+    [177]
+     0 int data = -1
+    [178]
+     0 int data = -1
+    [179]
+     0 int data = -1
+    [180]
+     0 int data = -1
+    [181]
+     0 int data = -1
+    [182]
+     0 int data = -1
+    [183]
+     0 int data = -1
+    [184]
+     0 int data = -1
+    [185]
+     0 int data = -1
+    [186]
+     0 int data = -1
+    [187]
+     0 int data = -1
+    [188]
+     0 int data = -1
+    [189]
+     0 int data = -1
+    [190]
+     0 int data = -1
+    [191]
+     0 int data = -1
+    [192]
+     0 int data = -1
+    [193]
+     0 int data = -1
+    [194]
+     0 int data = -1
+    [195]
+     0 int data = -1
+    [196]
+     0 int data = -1
+    [197]
+     0 int data = -1
+    [198]
+     0 int data = -1
+    [199]
+     0 int data = -1
+  0 vector m_ValueArrayDelta
+   0 Array Array (30 items)
+    0 int size = 30
+    [0]
+     0 ValueDelta data
+      0 float m_Start = 0.001
+      0 float m_Stop = 0.9999999
+    [1]
+     0 ValueDelta data
+      0 float m_Start = 0.0010000002
+      0 float m_Stop = 1.0000002
+    [2]
+     0 ValueDelta data
+      0 float m_Start = 0.0010000002
+      0 float m_Stop = 0.9999998
+    [3]
+     0 ValueDelta data
+      0 float m_Start = -0.14359055
+      0 float m_Stop = -0.05749367
+    [4]
+     0 ValueDelta data
+      0 float m_Start = -0.026722861
+      0 float m_Stop = -0.48411348
+    [5]
+     0 ValueDelta data
+      0 float m_Start = 0.44260317
+      0 float m_Stop = 0.6324843
+    [6]
+     0 ValueDelta data
+      0 float m_Start = 0.5069507
+      0 float m_Stop = 0.46408683
+    [7]
+     0 ValueDelta data
+      0 float m_Start = 0.82011056
+      0 float m_Stop = 0.59156865
+    [8]
+     0 ValueDelta data
+      0 float m_Start = 0.042863954
+      0 float m_Stop = -0.37938154
+    [9]
+     0 ValueDelta data
+      0 float m_Start = -0.26188236
+      0 float m_Stop = 0.53920287
+    [10]
+     0 ValueDelta data
+      0 float m_Start = -0
+      0 float m_Stop = -0
+    [11]
+     0 ValueDelta data
+      0 float m_Start = 0
+      0 float m_Stop = 0
+    [12]
+     0 ValueDelta data
+      0 float m_Start = 0
+      0 float m_Stop = 0
+    [13]
+     0 ValueDelta data
+      0 float m_Start = -0
+      0 float m_Stop = -0
+    [14]
+     0 ValueDelta data
+      0 float m_Start = 0
+      0 float m_Stop = 0
+    [15]
+     0 ValueDelta data
+      0 float m_Start = 0
+      0 float m_Stop = 0
+    [16]
+     0 ValueDelta data
+      0 float m_Start = -0.7071068
+      0 float m_Stop = -0.7071068
+    [17]
+     0 ValueDelta data
+      0 float m_Start = 0
+      0 float m_Stop = 0
+    [18]
+     0 ValueDelta data
+      0 float m_Start = -0
+      0 float m_Stop = -0
+    [19]
+     0 ValueDelta data
+      0 float m_Start = 0.7071068
+      0 float m_Stop = 0.7071068
+    [20]
+     0 ValueDelta data
+      0 float m_Start = -0.7071068
+      0 float m_Stop = -0.7071068
+    [21]
+     0 ValueDelta data
+      0 float m_Start = 0
+      0 float m_Stop = 0
+    [22]
+     0 ValueDelta data
+      0 float m_Start = -0
+      0 float m_Stop = -0
+    [23]
+     0 ValueDelta data
+      0 float m_Start = 0.7071068
+      0 float m_Stop = 0.7071068
+    [24]
+     0 ValueDelta data
+      0 float m_Start = 1
+      0 float m_Stop = 1
+    [25]
+     0 ValueDelta data
+      0 float m_Start = 1
+      0 float m_Stop = 1
+    [26]
+     0 ValueDelta data
+      0 float m_Start = 1
+      0 float m_Stop = 1
+    [27]
+     0 ValueDelta data
+      0 float m_Start = 1
+      0 float m_Stop = 1
+    [28]
+     0 ValueDelta data
+      0 float m_Start = 1
+      0 float m_Stop = 1
+    [29]
+     0 ValueDelta data
+      0 float m_Start = 1
+      0 float m_Stop = 1
+  0 vector m_ValueArrayReferencePose
+   0 Array Array (0 items)
+    0 int size = 0
+  0 bool m_Mirror = false
+  0 bool m_LoopTime = false
+  0 bool m_LoopBlend = false
+  0 bool m_LoopBlendOrientation = false
+  0 bool m_LoopBlendPositionY = false
+  0 bool m_LoopBlendPositionXZ = false
+  0 bool m_StartAtOrigin = true
+  0 bool m_KeepOriginalOrientation = false
+  0 bool m_KeepOriginalPositionY = true
+  0 bool m_KeepOriginalPositionXZ = false
+  1 bool m_HeightFromFeet = false
+ 0 AnimationClipBindingConstant m_ClipBindingConstant
+  0 vector genericBindings
+   1 Array Array (9 items)
+    0 int size = 9
+    [0]
+     0 GenericBinding data
+      0 unsigned int path = 3807697153
+      0 unsigned int attribute = 3
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [1]
+     0 GenericBinding data
+      0 unsigned int path = 3807697153
+      0 unsigned int attribute = 1
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [2]
+     0 GenericBinding data
+      0 unsigned int path = 3807697153
+      0 unsigned int attribute = 2
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [3]
+     0 GenericBinding data
+      0 unsigned int path = 179135375
+      0 unsigned int attribute = 1
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [4]
+     0 GenericBinding data
+      0 unsigned int path = 858159017
+      0 unsigned int attribute = 1
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [5]
+     0 GenericBinding data
+      0 unsigned int path = 179135375
+      0 unsigned int attribute = 2
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [6]
+     0 GenericBinding data
+      0 unsigned int path = 858159017
+      0 unsigned int attribute = 2
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [7]
+     0 GenericBinding data
+      0 unsigned int path = 179135375
+      0 unsigned int attribute = 3
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+    [8]
+     0 GenericBinding data
+      0 unsigned int path = 858159017
+      0 unsigned int attribute = 3
+      0 PPtr<Object> script
+       0 int m_FileID = 0
+       0 SInt64 m_PathID = 0
+      0 int typeID = 4
+      0 UInt8 customType = 0
+      1 UInt8 isPPtrCurve = 0
+  0 vector pptrCurveMapping
+   1 Array Array (0 items)
+    0 int size = 0
+ 0 bool m_HasGenericRootTransform = false
+ 1 bool m_HasMotionFloatCurves = false
+ 0 vector m_Events
+  1 Array Array (0 items)
+   0 int size = 0
